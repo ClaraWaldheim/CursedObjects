@@ -1,0 +1,332 @@
+
+#title {
+ width: 800px;
+    z-index: 0;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+
+}
+
+
+
+body {
+    background-color: rgb(255, 79, 208);
+        color: rgb(14, 165, 82);
+
+}
+
+
+
+.night {
+    background-color: rgb(92, 10, 127);
+        color: rgb(14, 165, 82);
+}
+
+@font-face {
+    font-family: "Helvetica";
+    src: url("Helvetica.ttc");
+}
+
+
+
+p{font-family: Arial, Helvetica, sans-serif;}
+a{font-family: Helvetica bold;}
+
+
+#answer {
+    background-color: lime;
+}
+
+img{
+transition: opacity 3.0s ease;
+}
+
+#lamp {
+     width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 100px;
+    left: 0px;
+    mix-blend-mode: exclusion;
+     animation-duration: 5s;
+}
+
+#Gorilla {
+    width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 2100px;
+    left: 500px;
+    mix-blend-mode: exclusion;
+}
+
+#Gorillatext {
+    opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 2100px;
+    left: 500px;
+}
+
+#Gorilla:hover {
+    cursor: pointer;
+}
+
+#ornament {
+    width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 5200px;
+    left: 500px;
+    mix-blend-mode: exclusion;
+}
+
+#ornamenttext {
+   opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 5200px;
+    left: 500px;
+}
+
+#switch {
+  width: 200px;
+    z-index: 0;
+    position: absolute;
+    top: 600px;
+    left: 2000px;
+    mix-blend-mode: exclusion;
+}
+
+#switch:hover {
+    cursor: pointer;
+}
+
+#ornament:hover {
+    cursor: pointer;
+}
+
+#lamp:hover {
+    cursor: pointer;
+}
+
+#collectable {
+  width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 2350px;
+    left: 2500px;
+    mix-blend-mode: exclusion;
+}
+
+#collectabletext {
+    opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 2350px;
+    left: 2500px;
+}
+
+#collectable:hover {
+    cursor: pointer;
+}
+
+#earrings {
+  width: 400px;
+    z-index: 1;
+    position: absolute;
+    top: 1300px;
+    left: 1200px;
+    mix-blend-mode: exclusion;
+}
+
+#earringstext {
+   opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 1300px;
+    left: 1200px;
+}
+#earrings:hover {
+    cursor: pointer;
+}
+
+#cup {
+  width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 4700px;
+    left: 2000px;
+    mix-blend-mode: exclusion;
+}
+
+#cuptext {
+   opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 4700px;
+    left: 2000px;
+}
+
+#cup:hover {
+    cursor: pointer;
+}
+
+#book {
+  width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 5500px;
+    left: 3500px;
+    mix-blend-mode: exclusion;
+}
+
+#booktext {
+   opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 5500px;
+    left: 3500px;
+}
+
+#book:hover {
+    cursor: pointer;
+}
+
+#necklace {
+  width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 3900px;
+    left: 1200px;
+    mix-blend-mode: exclusion;
+}
+
+#necklacetext {
+    opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 3900px;
+    left: 1200px;
+}
+
+#necklace:hover {
+    cursor: pointer;
+}
+
+#pen {
+  width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 1200px;
+    left: 2850px;
+    mix-blend-mode: exclusion;
+}
+
+#pentext {
+    opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 1200px;
+    left: 2850px;
+}
+
+
+#pen:hover {
+    cursor: pointer;
+}
+
+#rat {
+  width: 500px;
+    z-index: 1;
+    position: absolute;
+    top: 200px;
+    left: 3200px;
+    mix-blend-mode: exclusion;
+}
+
+#rattext {
+    opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 200px;
+    left: 3200px;
+}
+
+
+#rat:hover {
+    cursor: pointer;
+}
+
+#scooper {
+  width: 400px;
+    z-index: 1;
+    position: absolute;
+    top: 3600px;
+    left: 2900px;
+    mix-blend-mode: exclusion;
+}
+
+#scoopertext {
+    opacity: 0;
+    width: 500px;
+    z-index: 0;
+    position: absolute;
+    top: 3600px;
+    left: 2900px;
+}
+
+#scooper:hover {
+    cursor: pointer;
+}
+
+@keyframes fadeout {
+  0% {
+    opacity:1;
+  }
+  100% {
+    opacity:0;
+  }
+}
+
+#record {
+  width: 400px;
+    z-index: 0;
+    position: absolute;
+    top: 3000px;
+    left: 1600px;
+    mix-blend-mode: exclusion;
+}
+
+#record:hover {
+    cursor: pointer;
+}
+
+@keyframes fadeout {
+  0% {
+    opacity:1;
+  }
+  100% {
+    opacity:0;
+  }
+}
+
+
+
+button {
+    background: none;
+    border: 1px solid rgb(249, 199, 221);
+    color: rgb(249, 199, 221);
+}
+
+/* add your own styling here */
